@@ -12,12 +12,12 @@ public class Main {
         showAttack(warrior);
         showAttack(mage);
 
-        System.out.println("\nChecking characters:");
+        System.out.println("\nCharacters:");
 
         Character[] characters = {warrior, mage};
 
         for (int i = 0; i < characters.length; i++) {
-            System.out.println("Checking character: "
+            System.out.println("Characters: "
                     + characters[i].getName());
         }
 

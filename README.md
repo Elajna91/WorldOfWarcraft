@@ -1,5 +1,5 @@
 # World of Warcraft – Java
-## Hur kör man programmet?
+## 1. Hur kör man programmet?
 
 Man öppnar projektet i IntelliJ och kör Main.java med den gröna pilen.
 
