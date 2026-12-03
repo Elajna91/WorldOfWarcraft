@@ -7,9 +7,9 @@ Mitt program handlar om World of Warcraft. Jag har två karaktärer, Duncan som 
 
 Utskrift från Run:
 
-==============================
+
 WORLD OF WARCRAFT
-==============================
+
 Duncan (Human Warrior) uses Charge!
 Elajna (Human Mage) uses Frostbolt!
 
