@@ -6,5 +6,27 @@ public class Main {
         System.out.println("     WORLD OF WARCRAFT");
         System.out.println("==============================");
 
+        Warrior warrior = new Warrior("Duncan", "Human", 100);
+        Mage mage = new Mage("Elajna", "Human", 80);
+
+        showAttack(warrior);
+        showAttack(mage);
+
+
+        System.out.println("Duncan HP before: " + warrior.getHp());
+
+        warrior.setHp(0);
+
+        System.out.println("Duncan HP after: " + warrior.getHp());
+
+
+        System.out.println("Total characters: "
+                + Character.getTotalCharacters());
+
+    }
+
+
+    public static void showAttack(Character character) {
+        character.attack();
     }
 }
