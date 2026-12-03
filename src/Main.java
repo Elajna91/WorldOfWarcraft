@@ -12,6 +12,15 @@ public class Main {
         showAttack(warrior);
         showAttack(mage);
 
+        System.out.println("\nChecking characters:");
+
+        Character[] characters = {warrior, mage};
+
+        for (int i = 0; i < characters.length; i++) {
+            System.out.println("Checking character: "
+                    + characters[i].getName());
+        }
+
 
         System.out.println("Duncan HP before: " + warrior.getHp());
 
